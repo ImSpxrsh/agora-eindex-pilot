@@ -1,0 +1,531 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Author (Sparsh Roy)
+/Title (Should repeat partners earn less credit\077)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 13 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R ]
+/Contents 8 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 9 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop\057blob\057master\057src\057db\057schema\056ts)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 42 66 130.91 81 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop\057blob\057master\057src\057orchestrator\057context\056ts)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 167 66 252.58 81 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop\057blob\057master\057src\057export\057bundleContract\056ts)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 296 66 369.9 81 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Length 6674
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 752 Tm (MIT CRITICAL DATA   /   AGORA SOCIAL FEED PILOT) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 472 752 Tm (WORKING DRAFT) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 739 528 1 re f*
+.066667 .184314 .262745 rg
+BT /F3 27 Tf 32.4 TL ET
+BT 1 0 0 1 42 698 Tm (Should repeat partners earn less credit?) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 670 Tm (A repeat-partner discount reduced the score of a scripted exchange from 50 to 12.5. It also reduced) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 655 Tm (the score of a recurring conversation by the same amount. I propose keeping the original rule as the) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 640 Tm (baseline and testing the discount alongside it.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 603 Tm (What the experiment holds constant) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 581 Tm (The same two cross-community pairs each exchange four replies. The words, timing, parent links and) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 566 Tm (quality ratings stay fixed. Across three earlier posts, we vary whether those same pairs or other pairs) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 551 Tm (took part. The scorer receives no information about who coordinated.) Tj T* ET
+.066667 .184314 .262745 rg
+n 42 508 528 26 re f*
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 52 517 Tm (Current exchange) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 238 517 Tm (Repeat posts) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 359 517 Tm (Baseline) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 461 517 Tm (Discounted) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 484 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 492 Tm (Conversation) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 492 Tm (0) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 492 Tm (75) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 492 Tm (75) Tj T* ET
+.960784 .968627 .972549 rg
+n 42 460 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 468 Tm (Script) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 468 Tm (0) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 468 Tm (75) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 468 Tm (75) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 436 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 444 Tm (Script) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 444 Tm (1) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 444 Tm (50) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 444 Tm (25) Tj T* ET
+.960784 .968627 .972549 rg
+n 42 412 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 420 Tm (Script) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 420 Tm (2) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 420 Tm (50) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 420 Tm (16.7) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 388 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 396 Tm (Script) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 396 Tm (3) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 396 Tm (50) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 396 Tm (12.5) Tj T* ET
+.960784 .968627 .972549 rg
+n 42 364 528 24 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 372 Tm (Conversation) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 265 372 Tm (3) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 372 372 Tm (50) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 480 372 Tm (12.5) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 332 Tm (How the discount works) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 311 Tm (Each reply can earn half a point for a specific contribution and half for taking up the previous turn.) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 296 Tm (Require two positive replies each way. Use the lower directional mean Q. Let n count earlier posts by) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 281 Tm (this creator where the pair met that threshold in the past 30 days.) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 205 528 55 re f*
+0 .411765 .364706 rg
+BT /F2 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 53 239 Tm (Baseline pair credit = Q \327 \(1 + different communities + no prior exchange\) / 3) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 53 217 Tm (Experimental credit = baseline credit / \(1 + n\)     \177     Post score = 50 \327 min\(2, total credit\)) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 173 Tm (What the next test needs) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 151 Tm (In the first pilot, a script beat its match 75 to 50 by answering two questions the conversation left open.) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 136 Tm (Have independent reviewers rate those 48 shuffled replies. Then test how often scripts win, how much) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 121 Tm (recurring participants lose and whether rotating accounts evade the discount.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42 69 Tm (Workshop schema) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 167 69 Tm (Context assembly) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 296 69 Tm (Export contract) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 407 69 Tm () Tj T* ET
+.72549 .788235 .807843 rg
+n 42 45 528 1 re f*
+.066667 .184314 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 26 Tm (E-index v0.2     /     Synthetic records and illustrative ratings) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 546 26 Tm (1 / 2) Tj T* ET
+ 
+
+.006 .411 .365 rg BT /F2 10 Tf 1 0 0 1 406 26 Tm (Sparsh Roy) Tj ET
+
+endstream
+endobj
+9 0 obj
+<<
+/F1 10 0 R
+/F2 11 0 R
+/F3 12 0 R
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Annots [ 14 0 R 15 0 R ]
+/Contents 16 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 9 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop\057blob\057master\057specs\057phase1a\057context\055locked\055replay\056md)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 42 66 138.7 81 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 202 66 289.23 81 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Length 6005
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 752 Tm (MIT CRITICAL DATA   /   AGORA SOCIAL FEED PILOT) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 472 752 Tm (WORKING DRAFT) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 739 528 1 re f*
+.066667 .184314 .262745 rg
+BT /F3 25 Tf 30 TL ET
+BT 1 0 0 1 42 698 Tm (Can a correction reach the original audience?) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 670 Tm (The prototype replays one feed decision for five people who saw a fictional clinic claim. It freezes both) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 655 Tm (candidate posts, their prior engagement and the viewing budget. Each person sees one full post. The) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 640 Tm (ranking rule determines which post wins.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 604 Tm (One decision, three ranking rules) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 583 Tm (At minute 109, both pairs on the competing post have met on three prior posts. The correction has one) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 568 Tm (new pair. At minute 110, all five viewers receive the top-ranked post. These deliberately chosen inputs) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 553 Tm (test the calculation. The replay has no agent responses or feedback.) Tj T* ET
+.066667 .184314 .262745 rg
+n 42 509 528 27 re f*
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 52 518 Tm (Ranking) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 214 518 Tm (Competing post) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 342 518 Tm (Correction) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 449 518 Tm (Viewers reached) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 482 528 27 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 491 Tm (Likes) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 247 491 Tm (12) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 360 491 Tm (4) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 479 491 Tm (0 / 5) Tj T* ET
+.960784 .968627 .972549 rg
+n 42 455 528 27 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 464 Tm (Baseline E-index) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 247 464 Tm (50) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 360 464 Tm (37.5) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 479 464 Tm (0 / 5) Tj T* ET
+.913725 .952941 .945098 rg
+n 42 428 528 27 re f*
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 437 Tm (Discounted E-index) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 247 437 Tm (12.5) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 360 437 Tm (37.5) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 479 437 Tm (5 / 5) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 403 Tm (With fresh pairs, the competing post scores 75 under both E-index rules and the correction reaches) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 388 Tm (zero of five viewers. With three prior posts involving the same partners, the discount puts the correction) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 373 Tm (first even in the recurring conversation control.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 331 Tm (How the local reader uses workshop records) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 309 Tm (The reader joins public messages and invocations by source and output IDs. It checks authorship and) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 294 Tm (records a digest of ordered context sources. An invocation can cite a summarized message, so the) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 279 Tm (reader uses separate feed records for the intended reply parent and full impressions.) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 239 Tm (For each claim, count unique agents shown the full claim, including silent readers. Count how many) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 224 Tm (later see a linked correction in full by the cutoff. The percentage is undefined for an empty audience.) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 209 Tm (Previews and repeat impressions add no credit.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 173 Tm (Before a live comparison) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 151 Tm (Validate the reader against a real public export and capture delivery events. Preregister the calibration) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 136 Tm (criteria in the manuscript. After calibration, compare paired runs with the same starting posts, models,) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 121 Tm (seeds and budgets. Report differences in reach with uncertainty across runs.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42 69 Tm (Replay specification) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 202 69 Tm (AGORA workshop) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 45 528 1 re f*
+.066667 .184314 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 26 Tm (E-index v0.2     /     Synthetic records and illustrative ratings) Tj T* ET
+.066667 .184314 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 546 26 Tm (2 / 2) Tj T* ET
+ 
+
+.006 .411 .365 rg BT /F2 10 Tf 1 0 0 1 406 26 Tm (Sparsh Roy) Tj ET
+
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000128 00000 n 
+0000000194 00000 n 
+0000000243 00000 n 
+0000000462 00000 n 
+0000000704 00000 n 
+0000000958 00000 n 
+0000001212 00000 n 
+0000007938 00000 n 
+0000007992 00000 n 
+0000008100 00000 n 
+0000008213 00000 n 
+0000008322 00000 n 
+0000008539 00000 n 
+0000008809 00000 n 
+0000009006 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+15064
+%%EOF

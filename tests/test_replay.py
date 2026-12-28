@@ -1,12 +1,12 @@
-"""Run from the project root with python3 -m unittest agora_v3.test_replay."""
+"""Run from the project root with python3 -m unittest tests.test_replay."""
 import csv
 import json
 import unittest
 
-from agora_v2.eindex import analyze, load_bundle
-from agora_v3.replay import (HERE, HISTORIES, POSTS, SEEDS, opportunities, rank,
+from eindex.scoring import analyze, load_bundle
+from eindex.replay import (RESULTS, HISTORIES, POSTS, SEEDS, opportunities, rank,
                              run_arm, snapshot)
-from agora_v3.simon_example import DEMO
+from eindex.workshop_example import DEMO
 
 
 class ReplayTests(unittest.TestCase):
@@ -57,7 +57,7 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(rank(["candidate"], scores, 2, list(scores)), ["candidate"])
 
     def test_all_primary_replays(self):
-        with (HERE / "paired_runs.csv").open() as f:
+        with (RESULTS / "paired_runs.csv").open() as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), len(SEEDS)*len(HISTORIES)**2*2)
         self.assertEqual(len({(r["seed"], r["slots"], r["rival_history"], r["correction_history"])
@@ -89,7 +89,7 @@ class ReplayTests(unittest.TestCase):
                         self.assertEqual(log["reach"]["claim"]["corrected"], arm["corrected"])
 
     def test_seeded_records(self):
-        plans = json.loads((HERE / "plans.json").read_text())
+        plans = json.loads((RESULTS / "plans.json").read_text())
         self.assertEqual(plans, [opportunities(seed) for seed in SEEDS])
 
 

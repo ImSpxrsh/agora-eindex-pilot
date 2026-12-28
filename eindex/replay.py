@@ -1,15 +1,16 @@
-"""Matched, offline feed decisions. Run from the project root with python3 -m agora_v3.replay."""
+"""Matched, offline feed decisions. Run from the project root with python3 -m eindex.replay."""
 import csv
 import json
 from pathlib import Path
 from random import Random
 from statistics import mean
 
-from agora_v2.eindex import analyze, digest, load_bundle
-from agora_v3.simon_example import example
+from eindex.scoring import analyze, digest, load_bundle
+from eindex.workshop_example import example
 
-HERE = Path(__file__).resolve().parent
-BASE = HERE.parent / "agora_v2" / "examples"
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "results"
+BASE = ROOT / "examples" / "histories"
 HISTORIES = {0: "fresh_script", 1: "one_repeat", 3: "three_repeats"}
 POSTS = ("candidate", "correction", "notice0", "notice1", "notice2")
 RULES = ("likes", "v1", "v2")
@@ -119,11 +120,11 @@ def run_arm(plan, scores, budget):
 
 
 def write_json(name, value):
-    (HERE / name).write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+    (RESULTS / name).write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
 
 
 def write_csv(name, rows):
-    with (HERE / name).open("w", newline="") as f:
+    with (RESULTS / name).open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
@@ -152,6 +153,7 @@ def summarize(rows):
 
 
 def main():
+    RESULTS.mkdir(exist_ok=True)
     example()
     plans = [opportunities(seed) for seed in SEEDS]
     rows, traces, snapshots = [], [], {}

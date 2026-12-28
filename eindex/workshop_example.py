@@ -2,10 +2,9 @@
 import json
 from pathlib import Path
 
-from agora_v2.eindex import read_bundle
+from eindex.scoring import read_bundle
 
-HERE = Path(__file__).resolve().parent
-DEMO = HERE / "simon_example"
+DEMO = Path(__file__).resolve().parents[1] / "examples" / "workshop"
 
 
 def example():

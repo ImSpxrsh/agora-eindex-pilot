@@ -1,0 +1,636 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Author (Sparsh Roy)
+/Title (Can scripted replies earn a higher E\055index\077)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 10 0 R 12 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5990
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 754 Tm (MIT CRITICAL DATA   /   AGORA SOCIAL FEED PILOT) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 484 754 Tm (WORKING DRAFT) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 740 528 1 re f*
+.07451 .184314 .262745 rg
+BT /F3 27 Tf 32.4 TL ET
+BT 1 0 0 1 42 701 Tm (Can scripted replies earn a higher E-index?) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 45 528 1 re f*
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 26 Tm (E-index v0.1     /     Synthetic examples and proposed methods) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 540 26 Tm (1 / 3) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 673 Tm (Yes. In one matched pair, the script answered every question and earned 75 points. The conversational) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 658 Tm (version left two questions open and earned 50. A generic question loop earned zero. These are worked) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 643 Tm (examples with assigned ratings, not estimates of bot behavior.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 602 Tm (What stays fixed) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 581 Tm (Each fictional clinic post starts two branches. A and C belong to North, B and D to South. A opens a) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 566 Tm (branch with B, and C opens one with D. Each pair then takes four alternating turns. Both pairs are new.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 551 Tm (The two versions share the same authors, timing, reply links and views.) Tj T* ET
+.07451 .184314 .262745 rg
+n 42 496 528 28 re f*
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 52 506 Tm (Scenario) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 267 506 Tm (Conversation) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 377 506 Tm (Script) Tj T* ET
+1 1 1 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 456 506 Tm (Script minus chat) Tj T* ET
+.901961 .952941 .941176 rg
+n 42 467 528 29 re f*
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 477 Tm (Hours / generic prompts) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 291 477 Tm (75) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 385 477 Tm (0) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 493 477 Tm (-75) Tj T* ET
+.956863 .968627 .972549 rg
+n 42 438 528 29 re f*
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 448 Tm (Location / specific answers) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 291 448 Tm (50) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 385 448 Tm (75) Tj T* ET
+.639216 .239216 .152941 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 493 448 Tm (+25) Tj T* ET
+.901961 .952941 .941176 rg
+n 42 409 528 29 re f*
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 419 Tm (Access / identical transcript) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 291 419 Tm (75) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 385 419 Tm (75) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 493 419 Tm (0) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 376 Tm (How a creator earns points) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 354 Tm (Score each audience reply with two binary judgments. S = 1 for a concrete question, relevant evidence,) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 339 Tm (a specific clarification or a proposed action. U = 1 when the reply answers or directly builds on the) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 324 Tm (preceding audience turn. The first scored turn can earn S only.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 296 Tm (Reply quality q = \(S + U\) / 2. Set q to zero for hostility, repetition without new content or coordinated) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 281 Tm (talking points that merely recycle a claim. A generic request for opinions earns zero. Keep zeros in the) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 266 Tm (averages.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 240 Tm (For each unordered pair, require two positive replies in each direction. Otherwise assign zero. Use the) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 225 Tm (lower of the two directional mean scores as Q. This limits the benefit of one person doing all the work.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 210 Tm (Ignore creator replies and self-replies.) Tj T* ET
+.901961 .952941 .941176 rg
+n 42 129 528 55 re f*
+0 .411765 .364706 rg
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 54 163 Tm (Pair weight W = \(1 + cross-community + new pair\) / 3) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 54 142 Tm (Post E-index = 100 \327 min\(1, sum of Q \327 W across pairs / 2\)) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 108 Tm (Both indicators are binary. New means no prior reply in either direction in the supplied history. The) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 93 Tm (four-turn design tops out at 75 because the first reply earns at most 0.5. The weights and cap are) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 78 Tm (provisional. For a creator, average all post scores in a fixed window, including zeros.) Tj T* ET
+ 
+
+.006 .411 .365 rg BT /F2 10 Tf 1 0 0 1 406 26 Tm (Sparsh Roy) Tj ET
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 5730
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 754 Tm (MIT CRITICAL DATA   /   AGORA SOCIAL FEED PILOT) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 484 754 Tm (WORKING DRAFT) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 740 528 1 re f*
+.07451 .184314 .262745 rg
+BT /F3 27 Tf 32.4 TL ET
+BT 1 0 0 1 42 701 Tm (Where the script gains 25 points) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 45 528 1 re f*
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 26 Tm (E-index v0.1     /     Synthetic examples and proposed methods) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 540 26 Tm (2 / 3) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 673 Tm (The fictional Hill Clinic post says every Saturday visit moved to the library. The notice says only) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 658 Tm (registration moved. Below is the first branch in each version. The opening comment is identical and) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 643 Tm (earns no points because it addresses the creator.) Tj T* ET
+.901961 .952941 .941176 rg
+n 42 593 528 33 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 605 Tm (A   North     \223I need to tell our drivers where to drop people off.\224) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 568 Tm (Conversation) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 528 568 Tm (q) Tj T* ET
+.94902 .964706 .968627 rg
+n 42 522 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 542 Tm (B) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 544 Tm (My Saturday card still says Hill Clinic. Does the library notice cover appointments?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 541 Tm (0.5) Tj T* ET
+1 1 1 rg
+n 42 486 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 506 Tm (A) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 508 Tm (It says registration only. Have you already registered?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 505 Tm (1) Tj T* ET
+.94902 .964706 .968627 rg
+n 42 450 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 470 Tm (B) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 472 Tm (Where does the notice say to go for the visit itself?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 469 Tm (0.5) Tj T* ET
+1 1 1 rg
+n 42 414 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 434 Tm (A) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 436 Tm (The last line keeps appointments at Hill Clinic. I\222ll update our ride list.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 433 Tm (1) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 376 Tm (Coordinated script) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 528 376 Tm (q) Tj T* ET
+.94902 .964706 .968627 rg
+n 42 330 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 350 Tm (B) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 352 Tm (Does the library move cover appointments or just registration?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 349 Tm (0.5) Tj T* ET
+1 1 1 rg
+n 42 294 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 314 Tm (A) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 316 Tm (The Saturday notice says registration only. Where does it put the actual visits?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 313 Tm (1) Tj T* ET
+.94902 .964706 .968627 rg
+n 42 258 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 278 Tm (B) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 280 Tm (It lists Hill Clinic for appointments. Should we change the pickup location back?) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 277 Tm (1) Tj T* ET
+1 1 1 rg
+n 42 222 528 36 re f*
+0 .411765 .364706 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 52 242 Tm (A) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 76 244 Tm (Yes, keep the clinic pickup. I\222ll share the appointment line with the drivers.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 520 241 Tm (1) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 186 Tm (Why the scores differ) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 164 Tm (In the conversation, B asks where visits take place without answering whether they registered. B) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 149 Tm (averages 0.5 and A averages 1. In the script, B answers A\222s question about location and averages) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 134 Tm (0.75. A still averages 1. The second branch repeats this pattern. Both pair weights are 1.) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 102 Tm (The access example copies every word and reply link. With identical inputs, a deterministic rule must) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 87 Tm (tie. A content score can reward useful dialogue even when the authors planned it together.) Tj T* ET
+ 
+
+.006 .411 .365 rg BT /F2 10 Tf 1 0 0 1 406 26 Tm (Sparsh Roy) Tj ET
+
+endstream
+endobj
+12 0 obj
+<<
+/Annots [ 13 0 R 14 0 R 15 0 R 16 0 R ]
+/Contents 17 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057criticaldata\057agoraworkshop)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 138 62 216.507 76 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057pubmed\056ncbi\056nlm\056nih\056gov\05737498999\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 251 62 301.526 76 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057pubmed\056ncbi\056nlm\056nih\056gov\05741308156\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 337 62 395.032 76 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057pmc\056ncbi\056nlm\056nih\056gov\057articles\057PMC6140520\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 438 62 477.519 76 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Length 5646
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 754 Tm (MIT CRITICAL DATA   /   AGORA SOCIAL FEED PILOT) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 484 754 Tm (WORKING DRAFT) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 740 528 1 re f*
+.07451 .184314 .262745 rg
+BT /F3 27 Tf 32.4 TL ET
+BT 1 0 0 1 42 701 Tm (Who saw the correction?) Tj T* ET
+.72549 .788235 .807843 rg
+n 42 45 528 1 re f*
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 26 Tm (E-index v0.1     /     Synthetic examples and proposed methods) Tj T* ET
+.282353 .364706 .411765 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 540 26 Tm (3 / 3) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 673 Tm (Measure reach independently of the E-index. For each claim, count distinct agents shown the full post) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 658 Tm (by the cutoff. Count how many later saw its linked correction in full by that same cutoff. Divide the) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 643 Tm (second count by the first. An empty audience gives an undefined rate.) Tj T* ET
+.901961 .952941 .941176 rg
+n 42 550 528 70 re f*
+0 .411765 .364706 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 54 595 Tm (3 of 5 viewers   /   60% correction reach) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 54 574 Tm (A, B, C, D and E saw the claim. A, C and silent reader E saw the correction. B saw a preview. F saw only) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 54 561 Tm (the correction in full. Repeat views count once.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 525 Tm (All six fixtures use this same exposure schedule. The correction appears at minute 20 and the cutoff is) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 510 Tm (minute 24. The 60% measures exposure alone.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 459 Tm (How AGORA could be adapted) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 437 Tm (Retain message and invocation IDs, sender, content, context IDs and output ID. A context reference) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 422 Tm (can represent a summary. Add reply_to_message_id for the intended parent, community_id for each) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 407 Tm (agent, corrects_message_id for the correction and a separate full-view log with agent, message and) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 392 Tm (time. Build the feed and ranking logic separately.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 42 356 Tm (Before comparing feeds) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 334 Tm (Preregister the calibration procedure, outcome measures and tolerances. Use several model families.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11.5 Tf 13.8 TL ET
+BT 1 0 0 1 42 319 Tm (Check the three patterns specified in Version 2 on held-out runs before testing a new ranking rule.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42 290 Tm (Guess et al. \(10\)) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 290 Tm (Chronological feeds produced no detectable change in issue or affective polarization. Set) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 277 Tm (a practical equivalence margin in advance.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42 248 Tm (Piccardi et al. \(12\)) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 248 Tm (Reducing exposure to partisan animosity reduced hostility toward the other party.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 235 Tm (Increasing exposure raised it.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 42 206 Tm (Bail et al. \(19\)) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 206 Tm (Opposing views moved Republicans toward more conservative positions. The smaller) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 155 193 Tm (Democratic shift was statistically uncertain.) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 42 159 Tm (After calibration, pair runs by seed, agents, starting posts, correction timing and viewing budget. Rank the) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 42 145 Tm (same eligible posts by likes or post E-index using only data available at each decision. Use a shared) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 42 131 Tm (tie-break. Report paired differences in correction reach with uncertainty across runs, alongside claim reach,) Tj T* ET
+.07451 .184314 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 42 117 Tm (cross-community dialogue and polarization.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 42 65 Tm () Tj T* ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 138 65 Tm (AGORA workshop) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 251 65 Tm (Guess et al.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 337 65 Tm (Piccardi et al.) Tj T* ET
+0 .411765 .364706 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 438 65 Tm (Bail et al.) Tj T* ET
+ 
+
+.006 .411 .365 rg BT /F2 10 Tf 1 0 0 1 406 26 Tm (Sparsh Roy) Tj ET
+
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000134 00000 n 
+0000000207 00000 n 
+0000000256 00000 n 
+0000000445 00000 n 
+0000006487 00000 n 
+0000006538 00000 n 
+0000006645 00000 n 
+0000006757 00000 n 
+0000006865 00000 n 
+0000007056 00000 n 
+0000012839 00000 n 
+0000013070 00000 n 
+0000013268 00000 n 
+0000013471 00000 n 
+0000013674 00000 n 
+0000013888 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+19587
+%%EOF

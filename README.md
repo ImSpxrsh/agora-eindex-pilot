@@ -2,15 +2,29 @@
 
 Offline experiments on engagement scoring, coordinated replies, and correction reach in synthetic AGORA-style feeds. The pilot is a standalone research prototype. It uses a subset of public workshop fields and a proposed feed extension.
 
+**Start with the [briefs for Simon](briefs/README.md)** or open the [latest one-page summary](briefs/03-correction-reach.pdf). Pilot by Sparsh Roy.
+
+## Repository guide
+
+| Folder | Contents |
+| --- | --- |
+| [briefs](briefs/) | Three PDFs, a short discussion guide and a blinded rating sheet |
+| [eindex](eindex/) | Scoring, exposure measurement, the workshop example and the feed replay |
+| [examples](examples/) | Synthetic workshop records and prior exchanges used as inputs |
+| [results](results/) | The 18-condition summary, individual runs and impression traces |
+| [tests](tests/) | Checks for scoring, timing, eligibility and reproducibility |
+
+The former folders **agora_v2** and **agora_v3** were milestones of this pilot. The second milestone added a workshop record reader and a repeat-partner discount. The third added matched feed replays across individual audiences. Both now share one codebase. The labels v1 and v2 in the data mean baseline and discounted scoring, respectively.
+
 ## Run locally
 
 Use Python 3.10 or later from the repository root. Only the standard library is required.
 
 ```sh
-python3 -m agora_v3.replay
-python3 -m unittest agora_v3.test_replay
-python3 -m agora_v3.simon_example
-python3 agora_v2/eindex.py agora_v3/simon_example
+python3 -m eindex.replay
+python3 -m unittest tests.test_replay
+python3 -m eindex.workshop_example
+python3 -m eindex.scoring examples/workshop
 ```
 
 The first command recreates all replay results. The second checks the results and the public-record reader. The last two regenerate and inspect the three-record example.
@@ -19,7 +33,7 @@ The first command recreates all replay results. The second checks the results an
 
 The workshop example has a claim m1 by A, an invocation i2 by B with m1 in context, and an output m2 by B. A context reference can represent a summary. The fixture explicitly adds the reply link from m2 to m1, a separate correction m3 and the impression log. C and D are silent full viewers of the claim. C sees the correction in full, D sees only a preview and B sees the correction without a logged full view of the claim. Reach is 1/2. B's question earns no creator credit because there is no sustained audience exchange.
 
-The public reader joins messages.jsonl and invocations.jsonl by ID. The proposed feed.json supplies a community per agent, explicit reply and correction links, timestamps, ratings and full-view events. See agora_v3/simon_example for the format. The reader checks the links and rejects incomplete exposure logs. Its context digest covers ordered source IDs and text, not the rendered model prompt. The prototype assumes a self-contained public subset and has been exercised only on synthetic data.
+The public reader joins messages.jsonl and invocations.jsonl by ID. The proposed feed.json supplies a community per agent, explicit reply and correction links, timestamps, ratings and full-view events. See [the workshop example](examples/workshop/) for the format. The reader checks the links and rejects incomplete exposure logs. Its context digest covers ordered source IDs and text, not the rendered model prompt. The prototype assumes a self-contained public subset and has been exercised only on synthetic data.
 
 ## Scoring and reach
 
@@ -38,9 +52,9 @@ For each of 64 seeds, draw a synthetic audience of 64 agents. Each has a 75% cha
 
 Vary the number of prior qualifying posts for the rival and for the correction independently over 0, 1 and 3. Three background notices have fixed scores. The resulting 1,152 matched comparisons share 64 seeds. The outcomes are conditional on these synthetic choices. There is no behavioral response model or live AGORA run.
 
-- **agora_v3/summary.csv** gives the 18 conditions, mean reach, paired percentage-point change, counts of gains, ties and losses, and two extreme tie orders.
-- **agora_v3/paired_runs.csv** gives per-seed outcomes and hashes. **plans.json** and **snapshots.json** hold the audience assignments and scoring inputs. **example_traces.json** includes two impression-level comparisons.
-- **agora_v2/examples** supplies the synthetic starting records used to construct histories.
+- [summary.csv](results/summary.csv) gives the 18 conditions, mean reach, paired percentage-point change, counts of gains, ties and losses, and two extreme tie orders.
+- [paired_runs.csv](results/paired_runs.csv) gives per-seed outcomes and hashes. [plans.json](results/plans.json) and [snapshots.json](results/snapshots.json) hold the audience assignments and scoring inputs. [example_traces.json](results/example_traces.json) includes two impression-level comparisons.
+- [History fixtures](examples/histories/) supply the synthetic starting records used to construct histories.
 
 With one feed slot and three prior exchanges only on the competing post, the discount raised mean reach from 23.2% to 57.7%. With three prior exchanges only on the correction, it lowered reach from 5.8% to 2.0%. The latter change vanished when ties favored the correction. These are stress tests. Keep the baseline for comparison and assess the discount separately.
 
