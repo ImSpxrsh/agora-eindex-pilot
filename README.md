@@ -2,6 +2,8 @@
 
 Offline experiments on engagement scoring, coordinated replies, and correction reach in synthetic AGORA-style feeds. The pilot is a standalone research prototype. It uses a subset of public workshop fields and a proposed feed extension.
 
+**[Two-reader delivery demo](briefs/meeting/delivery-demo.md)** · Run `python3 -m eindex.delivery all` to trace ranking, delivery and correction reach.
+
 **[29 December experiment proposal](briefs/meeting/experiment.md)** · [Slides](briefs/meeting/AGORA-experiment.pdf) · [PowerPoint](briefs/meeting/AGORA-experiment.pptx)
 
 **Start with the [briefs for Simon](briefs/README.md)** or open the [latest one-page summary](briefs/03-correction-reach.pdf). Pilot by Sparsh Roy.

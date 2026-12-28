@@ -163,12 +163,23 @@ def analyze(messages, invocations, feed):
     require(used_labels == set(labels), "Unused ratings")
     require(feed["exposure_complete"] is True, "Incomplete exposure log")
     views = defaultdict(lambda: defaultdict(list))
-    for view in feed["exposures"]:
+    # Older feeds have minute precision only. A sequence can order events within
+    # a minute, but mixing ordered and unordered records would invent chronology.
+    exposures = feed["exposures"]
+    sequenced = any("sequence" in view for view in exposures)
+    seen = set()
+    for view in exposures:
         agent, mid, minute = view["agent_id"], view["message_id"], view["minute"]
         require(agent in communities and mid in meta and type(minute) is int
                 and minute >= meta[mid]["minute"] and type(view["full"]) is bool, "Invalid exposure")
+        sequence = view.get("sequence", 0)
+        if sequenced:
+            require("sequence" in view and type(sequence) is int and sequence >= 0,
+                    "Every exposure needs a nonnegative integer sequence")
+            require((minute, sequence) not in seen, "Duplicate exposure order")
+            seen.add((minute, sequence))
         if view["full"] and minute <= cutoff:
-            views[mid][agent].append(minute)
+            views[mid][agent].append((minute, sequence))
 
     # Freeze each historical pair at the time it first met the reciprocity threshold.
     # Later replies to that post cannot change the history available at a new post's launch.
