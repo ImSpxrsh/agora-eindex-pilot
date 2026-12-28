@@ -2,13 +2,15 @@
 
 Offline experiments on engagement scoring, coordinated replies, and correction reach in synthetic AGORA-style feeds. The pilot is a standalone research prototype. It uses a subset of public workshop fields and a proposed feed extension.
 
+**[29 December experiment proposal](briefs/meeting/experiment.md)** · [Slides](briefs/meeting/AGORA-experiment.pdf) · [PowerPoint](briefs/meeting/AGORA-experiment.pptx)
+
 **Start with the [briefs for Simon](briefs/README.md)** or open the [latest one-page summary](briefs/03-correction-reach.pdf). Pilot by Sparsh Roy.
 
 ## Repository guide
 
 | Folder | Contents |
 | --- | --- |
-| [briefs](briefs/) | Three PDFs, a short discussion guide and a blinded rating sheet |
+| [briefs](briefs/) | Meeting materials, three earlier PDFs, a short discussion guide and a blinded rating sheet |
 | [eindex](eindex/) | Scoring, exposure measurement, the workshop example and the feed replay |
 | [examples](examples/) | Synthetic workshop records and prior exchanges used as inputs |
 | [results](results/) | The 18-condition summary, individual runs and impression traces |
@@ -22,12 +24,19 @@ Use Python 3.10 or later from the repository root. Only the standard library is 
 
 ```sh
 python3 -m eindex.replay
-python3 -m unittest tests.test_replay
+python3 -m unittest
+python3 -m eindex.coordination
 python3 -m eindex.workshop_example
 python3 -m eindex.scoring examples/workshop
 ```
 
-The first command recreates all replay results. The second checks the results and the public-record reader. The last two regenerate and inspect the three-record example.
+The replay regenerates the original results. The coordination demo prints the four-condition comparison from the meeting draft, including per-seed counts. The last two commands regenerate and inspect the three-record example.
+
+## Check an AGORA export
+
+Run `python3 -m eindex.scoring --check-export /path/to/export` for a read-only check of public message and invocation links. It reports counts without printing message text or requiring feed metadata. The reader uses the top-level `run_id` from `manifest.json` to fill missing IDs in memory, including in `feed.json` when scoring. It rejects conflicting IDs. Older fixtures with explicit IDs still work without a manifest.
+
+For scoring and reach, add a matching `feed.json` alongside the export files in a working copy and run `python3 -m eindex.scoring /path/to/export`. A workshop transcript alone cannot supply full-view events. The check verifies linked authors and outputs. It does not certify the manifest's file hashes.
 
 ## What counts as evidence?
 

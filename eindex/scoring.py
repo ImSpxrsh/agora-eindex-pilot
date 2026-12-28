@@ -18,12 +18,32 @@ def digest(value):
                              ensure_ascii=False).encode()).hexdigest()
 
 
-def public_rows(path):
+def manifest_run_id(folder):
+    path = folder / "manifest.json"
+    if not path.exists():
+        return None
+    run = json.loads(path.read_text()).get("run_id")
+    require(isinstance(run, str) and run.strip(), "manifest.json requires a nonempty run_id")
+    return run
+
+
+def apply_run_id(row, run, source):
+    if run is not None:
+        require(row.get("run_id", run) == run, f"{source} run_id conflicts with manifest.json")
+        row["run_id"] = run
+    require(isinstance(row.get("run_id"), str) and row["run_id"].strip(),
+            f"{source} missing run_id. Supply manifest.json or a row-level run_id.")
+
+
+def public_rows(path, run=None):
     rows = []
     with path.open() as source:
-        for line in source:
+        for number, line in enumerate(source, 1):
+            if not line.strip():
+                continue
             row = json.loads(line)
             if row["channel"] == "public":
+                apply_run_id(row, run, f"{path.name} line {number}")
                 rows.append(row)
     return rows
 
@@ -45,13 +65,42 @@ def context_ids(row):
     return ids
 
 
+def load_public_records(folder, run):
+    messages = indexed(public_rows(folder / "messages.jsonl", run), "message_id")
+    invocations = indexed(public_rows(folder / "invocations.jsonl", run), "invocation_id")
+    return messages, invocations
+
+
+def check_export(folder):
+    """Check provenance without requiring a feed log or exposing message text."""
+    folder = Path(folder)
+    run = manifest_run_id(folder)
+    messages, invocations = load_public_records(folder, run)
+    runs = {r["run_id"] for r in [*messages.values(), *invocations.values()]}
+    require(len(runs) == 1 and messages, "Expected one run with public messages")
+    linked = 0
+    for mid, message in messages.items():
+        if message.get("source_invocation_id") is not None:
+            linked_invocation(mid, message, invocations)
+            linked += 1
+    return dict(run_id=runs.pop(), public_messages=len(messages), public_invocations=len(invocations),
+                linked_messages=linked, messages_without_invocation=len(messages)-linked)
+
+
+def linked_invocation(mid, message, invocations):
+    inv = invocations.get(message["source_invocation_id"])
+    require(inv is not None and inv["agent_id"] == message["sender_agent_id"]
+            and inv["output_message_id"] == mid, f"Invocation mismatch for {mid}")
+    return inv
+
+
 def load_bundle(folder):
     """Use the public subset only. Feed metadata is a separate, explicit input."""
     folder = Path(folder)
+    run = manifest_run_id(folder)
     feed = json.loads((folder / "feed.json").read_text())
-    messages = indexed(public_rows(folder / "messages.jsonl"), "message_id")
-    invocations = indexed(public_rows(folder / "invocations.jsonl"), "invocation_id")
-    return messages, invocations, feed
+    apply_run_id(feed, run, "feed.json")
+    return *load_public_records(folder, run), feed
 
 
 def read_bundle(folder):
@@ -85,9 +134,7 @@ def analyze(messages, invocations, feed):
         target = post.get("corrects_message_id")
         iid = m.get("source_invocation_id")
         if iid is not None:
-            inv = invocations[iid]
-            require(inv["agent_id"] == sender and inv["output_message_id"] == mid,
-                    f"Invocation mismatch for {mid}")
+            inv = linked_invocation(mid, m, invocations)
             ids = context_ids(inv)
             require(all(k in roots and meta[k]["minute"] <= post["minute"] for k in ids),
                     f"Context outside prior public messages for {mid}")
@@ -172,5 +219,11 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="Score a public workshop export with feed.json")
     parser.add_argument("folder", type=Path)
+    parser.add_argument("--check-export", action="store_true",
+                        help="Check public message links without feed.json")
     args = parser.parse_args()
-    print(json.dumps(read_bundle(args.folder), indent=2, ensure_ascii=False))
+    try:
+        result = check_export(args.folder) if args.check_export else read_bundle(args.folder)
+    except (OSError, ValueError, KeyError) as error:
+        parser.error(str(error))
+    print(json.dumps(result, indent=2, ensure_ascii=False))

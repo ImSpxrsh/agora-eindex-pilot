@@ -2,7 +2,9 @@
 
 **Sparsh Roy · AGORA E-index pilot**
 
-Start with [Who sees the correction?](03-correction-reach.pdf) for the latest one-page summary. The two earlier briefs show the scoring rule and the examples that motivated the replay.
+For the 29 December discussion, open the [experiment draft](meeting/experiment.md) and [slides](meeting/AGORA-experiment.pdf) or download the [PowerPoint](meeting/AGORA-experiment.pptx).
+
+[Who sees the correction?](03-correction-reach.pdf) summarizes the earlier replay. The two earlier briefs show the scoring rule and the examples that motivated the replay.
 
 | Brief | What to look for |
 | --- | --- |
