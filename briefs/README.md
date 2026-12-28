@@ -2,7 +2,13 @@
 
 **Sparsh Roy · AGORA E-index pilot**
 
-For the 29 December discussion, open the [experiment draft](meeting/experiment.md) and [slides](meeting/AGORA-experiment.pdf) or download the [PowerPoint](meeting/AGORA-experiment.pptx).
+## MIT Critical Data discussion · 29 December 2026
+
+[PowerPoint with speaker notes](meeting/AGORA-experiment.pptx) · [PDF slides](meeting/AGORA-experiment.pdf) · [Experiment draft](meeting/experiment.md) · [Collaboration plan and technical notes](meeting/collaboration.md)
+
+The 20-slide briefing covers the journal proposal, the E-index and the planned AGORA study. For a short technical discussion, start with slides 6–7 for the scoring example, 9–10 for exposure tracking, 12–13 for the experiment and 18–20 for collaboration and decisions. Slide 17 introduces the possible conference paper, *Beyond Likes*.
+
+## Earlier research briefs
 
 [Who sees the correction?](03-correction-reach.pdf) summarizes the earlier replay. The two earlier briefs show the scoring rule and the examples that motivated the replay.
 
