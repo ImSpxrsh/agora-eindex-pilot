@@ -42,7 +42,7 @@ The current reader accepts public workshop records and a proposed feed file. The
 ### Checks for the first run
 
 1. Run `python3 -m eindex.scoring --check-export /path/to/export` on a fresh authorized synthetic export. Confirm the manifest ID, public message count and linked authors. Keep a copy of the original export for comparison.
-2. Test a full claim view followed by a full correction, a preview, a failed delivery, a correction shown too early and a silent reader with repeated impressions. Resolve same-minute events using a finer clock before passing them to the current reader.
+2. Test a full claim view followed by a full correction, a preview, a failed delivery, a correction shown too early and a silent reader with repeated impressions. For same-minute events, supply a sequence number on every exposure. Check the [two-reader demo](delivery-demo.md) against the extension’s output.
 3. Freeze the original claim audience across all four arms. Check that the eligible lists, budgets and tie order match within each seed. In the fixed-input demo, changing reply links alone should leave likes rankings unchanged.
 4. Compare the baseline E-index with likes. For each seed, report both ranking differences and the change in that difference under coordination. Check that the numerator never exceeds the original audience. Separate the effect of eligibility from the effect of rank.
 5. Conduct a small cost and variance pilot. Record token counts, latency, retries and failed runs. Agree on the number of matched seeds before the main comparison. Resample complete four-arm blocks for uncertainty estimates.

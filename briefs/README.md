@@ -6,7 +6,7 @@
 
 [PowerPoint with speaker notes](meeting/AGORA-experiment.pptx) · [PDF slides](meeting/AGORA-experiment.pdf) · [Experiment draft](meeting/experiment.md) · [Collaboration plan and technical notes](meeting/collaboration.md)
 
-The 20-slide briefing covers the journal proposal, the E-index and the planned AGORA study. For a short technical discussion, start with slides 6–7 for the scoring example, 9–10 for exposure tracking, 12–13 for the experiment and 18–20 for collaboration and decisions. Slide 17 introduces the possible conference paper, *Beyond Likes*.
+The 20-slide briefing covers the journal proposal, the E-index and the planned AGORA study. For a short technical discussion, start with slides 5–7 for the formula and scoring example, 9–10 for exposure tracking, 12–13 for the experiment and 18–20 for collaboration and decisions. Slide 17 introduces the possible conference paper, *Beyond Likes*.
 
 [Live walkthrough for the meeting](meeting/delivery-demo.md) · Run `python3 -m eindex.delivery` to show the two silent readers, then try `failed` and `same-minute`.
 

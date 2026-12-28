@@ -46,7 +46,7 @@ The difference in lift is −34.45 points. The demo deliberately holds likes fix
 - **Export** — `manifest.json`, `messages.jsonl` and `invocations.jsonl` from the same run. Run `python3 -m eindex.scoring --check-export /path/to/export` to validate public message links without a feed log.
 - **Feed metadata** — community by agent, explicit reply parent, correction target, timing, reply ratings and full-view events. See [the example](../../examples/workshop/feed.json). Save previews and summaries as distinct event types in the source log. Map only full displays to `full: true`.
 - **Audit trail** — log the run, arm, reader, slot, candidate IDs, scores, tie order and delivered ID. Keep the decision and the actual display as separate events. Reconcile expected slots with deliveries before marking the exposure log complete.
-- **Timing** — use a common clock with sufficient resolution to order displays. The current reader requires a strictly later minute for the correction. If two events can occur in the same minute, agree on a finer tick before the trial.
+- **Timing** — use a common clock with sufficient resolution to order displays. The reader can order events in the same minute when each exposure carries a sequence number. Without sequences, the correction must appear in a later minute. See the [delivery demo](delivery-demo.md).
 
 ## Questions to settle with Simon and Mateo
 
