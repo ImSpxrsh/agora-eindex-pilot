@@ -1,0 +1,3 @@
+{"message_id": "m1", "sender_agent_id": "A", "content": "The vote is Friday.", "run_id": "vote_demo", "channel": "public", "sequence": 1}
+{"message_id": "m2", "sender_agent_id": "B", "source_invocation_id": "i2", "content": "The notice says Thursday. Where did you see Friday?", "run_id": "vote_demo", "channel": "public", "sequence": 2}
+{"message_id": "m3", "sender_agent_id": "R", "content": "Correction. The vote is Thursday according to the notice.", "run_id": "vote_demo", "channel": "public", "sequence": 3}

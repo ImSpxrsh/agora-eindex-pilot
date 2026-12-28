@@ -1,0 +1,2477 @@
+[
+  {
+    "row": {
+      "seed": 0,
+      "rival_history": 0,
+      "correction_history": 3,
+      "slots": 1,
+      "plan_hash": "a282e10e828a6f62121b8c2d236c81a8797582d0dd2e5646581c8952405768fd",
+      "snapshot_hash": "7bf8474ef08e6ec2b6e10964ff9b99204ab97fe0ea41fcbc687b102c7a11c65e",
+      "n": 45,
+      "eligible": 36,
+      "likes_reached": 13,
+      "likes_reach": 28.88888888888889,
+      "likes_rival_reach": 2.2222222222222223,
+      "v1_reached": 0,
+      "v1_reach": 0.0,
+      "v1_rival_reach": 55.55555555555556,
+      "v2_reached": 0,
+      "v2_reach": 0.0,
+      "v2_rival_reach": 55.55555555555556,
+      "first_delta": -15.555555555555555,
+      "last_delta": 0.0
+    },
+    "arms": {
+      "v1": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 0,
+        "rival": 25,
+        "reach": 0.0,
+        "rival_reach": 55.55555555555556,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": []
+      },
+      "v2": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 0,
+        "rival": 25,
+        "reach": 0.0,
+        "rival_reach": 55.55555555555556,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": []
+      },
+      "likes": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 13,
+        "rival": 1,
+        "reach": 28.88888888888889,
+        "rival_reach": 2.2222222222222223,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": [
+          "reader_01",
+          "reader_04",
+          "reader_12",
+          "reader_14",
+          "reader_23",
+          "reader_27",
+          "reader_28",
+          "reader_31",
+          "reader_32",
+          "reader_41",
+          "reader_49",
+          "reader_51",
+          "reader_63"
+        ]
+      }
+    }
+  },
+  {
+    "row": {
+      "seed": 0,
+      "rival_history": 3,
+      "correction_history": 0,
+      "slots": 1,
+      "plan_hash": "a282e10e828a6f62121b8c2d236c81a8797582d0dd2e5646581c8952405768fd",
+      "snapshot_hash": "773534ff57e331304a9dde3b80e80b43c6538a1e5acbc9afdc3fea2e09076953",
+      "n": 45,
+      "eligible": 36,
+      "likes_reached": 13,
+      "likes_reach": 28.88888888888889,
+      "likes_rival_reach": 2.2222222222222223,
+      "v1_reached": 7,
+      "v1_reach": 15.555555555555555,
+      "v1_rival_reach": 55.55555555555556,
+      "v2_reached": 18,
+      "v2_reach": 40.0,
+      "v2_rival_reach": 0.0,
+      "first_delta": 48.888888888888886,
+      "last_delta": 24.444444444444443
+    },
+    "arms": {
+      "v1": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 7,
+        "rival": 25,
+        "reach": 15.555555555555555,
+        "rival_reach": 55.55555555555556,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": [
+          "reader_06",
+          "reader_21",
+          "reader_24",
+          "reader_31",
+          "reader_34",
+          "reader_37",
+          "reader_46"
+        ]
+      },
+      "v2": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 18,
+        "rival": 0,
+        "reach": 40.0,
+        "rival_reach": 0.0,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": [
+          "reader_06",
+          "reader_17",
+          "reader_21",
+          "reader_23",
+          "reader_24",
+          "reader_25",
+          "reader_31",
+          "reader_34",
+          "reader_37",
+          "reader_38",
+          "reader_40",
+          "reader_44",
+          "reader_45",
+          "reader_46",
+          "reader_51",
+          "reader_52",
+          "reader_59",
+          "reader_63"
+        ]
+      },
+      "likes": {
+        "n": 45,
+        "eligible": 36,
+        "reached": 13,
+        "rival": 1,
+        "reach": 28.88888888888889,
+        "rival_reach": 2.2222222222222223,
+        "impressions": [
+          {
+            "agent_id": "reader_00",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_01",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_02",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_03",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_04",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_05",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_06",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_07",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_08",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_09",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_10",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_11",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_12",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_13",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_14",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_15",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_16",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_17",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_18",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_19",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_20",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_21",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_22",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_23",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_24",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_25",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_26",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_27",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_28",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_29",
+            "message_id": "notice1",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_30",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_31",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_32",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_33",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_34",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_35",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_36",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_37",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_38",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_39",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_40",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_41",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_42",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_43",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_44",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_45",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_46",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_47",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_48",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_49",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_50",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_51",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_52",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_53",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_54",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_55",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_56",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_57",
+            "message_id": "notice0",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_58",
+            "message_id": "candidate",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_59",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_60",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_61",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_62",
+            "message_id": "notice2",
+            "full": true,
+            "minute": 110
+          },
+          {
+            "agent_id": "reader_63",
+            "message_id": "correction",
+            "full": true,
+            "minute": 110
+          }
+        ],
+        "corrected": [
+          "reader_01",
+          "reader_04",
+          "reader_12",
+          "reader_14",
+          "reader_23",
+          "reader_27",
+          "reader_28",
+          "reader_31",
+          "reader_32",
+          "reader_41",
+          "reader_49",
+          "reader_51",
+          "reader_63"
+        ]
+      }
+    }
+  }
+]

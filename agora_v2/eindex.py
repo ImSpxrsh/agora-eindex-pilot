@@ -1,0 +1,176 @@
+"""Offline public-message analysis for the proposed AGORA feed extension."""
+from collections import defaultdict
+from hashlib import sha256
+import json
+from pathlib import Path
+
+VERSION = "0.2"
+WINDOW = 30 * 24 * 60  # minutes
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def digest(value):
+    return sha256(json.dumps(value, sort_keys=True, separators=(",", ":"),
+                             ensure_ascii=False).encode()).hexdigest()
+
+
+def public_rows(path):
+    rows = []
+    with path.open() as source:
+        for line in source:
+            row = json.loads(line)
+            if row["channel"] == "public":
+                rows.append(row)
+    return rows
+
+
+def indexed(rows, field):
+    result = {}
+    for row in rows:
+        key = row[field]
+        require(isinstance(key, str) and key and key not in result, f"Invalid or duplicate {field}")
+        result[key] = row
+    return result
+
+
+def context_ids(row):
+    ids = row["context_message_ids"]
+    if isinstance(ids, str):
+        ids = json.loads(ids)
+    require(isinstance(ids, list) and all(isinstance(x, str) for x in ids), "Invalid context IDs")
+    return ids
+
+
+def load_bundle(folder):
+    """Use the public subset only. Feed metadata is a separate, explicit input."""
+    folder = Path(folder)
+    feed = json.loads((folder / "feed.json").read_text())
+    messages = indexed(public_rows(folder / "messages.jsonl"), "message_id")
+    invocations = indexed(public_rows(folder / "invocations.jsonl"), "invocation_id")
+    return messages, invocations, feed
+
+
+def read_bundle(folder):
+    return analyze(*load_bundle(folder))
+
+
+def analyze(messages, invocations, feed):
+    run = feed["run_id"]
+    cutoff = feed["cutoff_minute"]
+    require(type(cutoff) is int, "Expected integer cutoff")
+    communities = feed["communities"]
+    require(all(isinstance(c, str) and c for c in communities.values()), "Missing community")
+    meta = feed["posts"]
+    require(set(messages) == set(meta), "Feed metadata must cover exactly the public messages")
+    require(all(r["run_id"] == run for r in [*messages.values(), *invocations.values()]),
+            "Mixed run IDs")
+    require(all(type(m["minute"]) is int for m in meta.values()), "Invalid post time")
+    require(all(type(m["sequence"]) is int for m in messages.values()), "Invalid sequence")
+    ordered = sorted(messages, key=lambda k: messages[k]["sequence"])
+    require(len({messages[k]["sequence"] for k in ordered}) == len(ordered), "Duplicate sequence")
+    roots, edges, corrections = {}, defaultdict(lambda: defaultdict(list)), defaultdict(list)
+    evidence = []
+    used_labels = set()
+    labels = feed["ratings"]
+    for mid in ordered:
+        m, post = messages[mid], meta[mid]
+        sender = m["sender_agent_id"]
+        require(sender in communities, f"Unknown sender {sender}")
+        require(isinstance(m["content"], str), "Invalid content")
+        parent = post["reply_to_message_id"]
+        target = post.get("corrects_message_id")
+        iid = m.get("source_invocation_id")
+        if iid is not None:
+            inv = invocations[iid]
+            require(inv["agent_id"] == sender and inv["output_message_id"] == mid,
+                    f"Invocation mismatch for {mid}")
+            ids = context_ids(inv)
+            require(all(k in roots and meta[k]["minute"] <= post["minute"] for k in ids),
+                    f"Context outside prior public messages for {mid}")
+            evidence.append({"message_id": mid, "invocation_id": iid,
+                             "ordered_context_hash": digest([(k, messages[k]["content"]) for k in ids])})
+        if parent is None:
+            roots[mid] = mid
+            if target is not None:
+                require(target in roots and roots[target] == target and target != mid
+                        and meta[target]["minute"] < post["minute"], "Invalid correction link")
+                corrections[target].append(mid)
+            continue
+        require(target is None and parent in roots and meta[parent]["minute"] <= post["minute"],
+                f"Invalid reply link for {mid}")
+        roots[mid] = root = roots[parent]
+        recipient = messages[parent]["sender_agent_id"]
+        creator = messages[root]["sender_agent_id"]
+        if sender == recipient or creator in (sender, recipient):
+            continue
+        label = labels[mid]
+        require(label in ("00", "10", "01", "11", "X"), f"Invalid rating for {mid}")
+        used_labels.add(mid)
+        if post["minute"] <= cutoff:
+            pair = tuple(sorted((sender, recipient)))
+            edges[root][pair].append((sender, mid, 0 if label == "X" else label.count("1") / 2))
+    require(used_labels == set(labels), "Unused ratings")
+    require(feed["exposure_complete"] is True, "Incomplete exposure log")
+    views = defaultdict(lambda: defaultdict(list))
+    for view in feed["exposures"]:
+        agent, mid, minute = view["agent_id"], view["message_id"], view["minute"]
+        require(agent in communities and mid in meta and type(minute) is int
+                and minute >= meta[mid]["minute"] and type(view["full"]) is bool, "Invalid exposure")
+        if view["full"] and minute <= cutoff:
+            views[mid][agent].append(minute)
+
+    # Freeze each historical pair at the time it first met the reciprocity threshold.
+    # Later replies to that post cannot change the history available at a new post's launch.
+    root_ids = [m for m in ordered if roots[m] == m and meta[m]["minute"] <= cutoff]
+    history = defaultdict(list)
+    posts = {}
+    for root in sorted(root_ids, key=lambda k: (meta[k]["minute"], messages[k]["sequence"])):
+        start = meta[root]["minute"]
+        creator = messages[root]["sender_agent_id"]
+        totals = [0.0, 0.0]
+        details = []
+        for pair, replies in edges[root].items():
+            means = []
+            for agent in pair:
+                values = [q for a, _, q in replies if a == agent]
+                means.append(sum(values) / len(values) if sum(q > 0 for q in values) >= 2 else 0)
+            quality = min(means)
+            cross = communities[pair[0]] != communities[pair[1]]
+            prior = [r for r, completed in history[creator, pair] if start - WINDOW <= completed < start]
+            weight = (1 + cross + (not prior)) / 3
+            base = quality * weight
+            adjusted = base / (1 + len(prior))
+            totals[0] += base
+            totals[1] += adjusted
+            if quality > 0:
+                completion = max(sorted(meta[mid]["minute"] for a, mid, q in replies
+                                        if a == agent and q > 0)[1] for agent in pair)
+                history[creator, pair].append((root, completion))
+            details.append(dict(pair=pair, replies=[mid for _, mid, _ in replies],
+                                directional_means=means, quality=quality, cross=cross,
+                                prior_roots=prior, base=base, adjusted=adjusted))
+        posts[root] = dict(v1=50 * min(2, totals[0]), v2=50 * min(2, totals[1]), pairs=details)
+
+    reach = {}
+    for claim, linked in corrections.items():
+        if claim not in posts:
+            continue
+        audience = views[claim]
+        reached = sorted(a for a, times in audience.items()
+                         if any(t > min(times) for c in linked for t in views[c].get(a, [])))
+        reach[claim] = dict(viewers=sorted(audience), corrected=reached,
+                            percent=100 * len(reached) / len(audience) if audience else None)
+    return dict(version=VERSION, run_id=run, cutoff=cutoff, posts=posts, reach=reach,
+                context_evidence=evidence, input_hash=digest([messages, invocations, feed]))
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Score a public workshop export with feed.json")
+    parser.add_argument("folder", type=Path)
+    args = parser.parse_args()
+    print(json.dumps(read_bundle(args.folder), indent=2, ensure_ascii=False))

@@ -1,0 +1,66 @@
+{
+  "run_id": "vote_demo",
+  "cutoff_minute": 10,
+  "exposure_complete": true,
+  "communities": {
+    "A": "north",
+    "B": "south",
+    "C": "north",
+    "D": "south",
+    "R": "notice"
+  },
+  "posts": {
+    "m1": {
+      "minute": 0,
+      "reply_to_message_id": null
+    },
+    "m2": {
+      "minute": 2,
+      "reply_to_message_id": "m1"
+    },
+    "m3": {
+      "minute": 5,
+      "reply_to_message_id": null,
+      "corrects_message_id": "m1"
+    }
+  },
+  "ratings": {},
+  "exposures": [
+    {
+      "agent_id": "C",
+      "message_id": "m1",
+      "minute": 1,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "m1",
+      "minute": 1,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "m1",
+      "minute": 2,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "m3",
+      "minute": 6,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "m3",
+      "minute": 6,
+      "full": false
+    },
+    {
+      "agent_id": "B",
+      "message_id": "m3",
+      "minute": 7,
+      "full": true
+    }
+  ]
+}

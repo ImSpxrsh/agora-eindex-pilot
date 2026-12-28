@@ -1,0 +1,3764 @@
+{
+  "0_0": {
+    "input_hash": "1f2aefba82dfa40b2d03315cec76ad8aaefc09dad0b848dd3c4d063769f8653b",
+    "scores": {
+      "v1": {
+        "candidate": 75.0,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 75.0,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      }
+    }
+  },
+  "0_1": {
+    "input_hash": "a8c0407f0adc757a367c2febd36b9c314c27e57d9ff32555f42be37e416b0c8b",
+    "scores": {
+      "v1": {
+        "candidate": 75.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 75.0,
+        "correction": 12.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      }
+    }
+  },
+  "0_3": {
+    "input_hash": "7bf8474ef08e6ec2b6e10964ff9b99204ab97fe0ea41fcbc687b102c7a11c65e",
+    "scores": {
+      "v1": {
+        "candidate": 75.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 75.0,
+        "correction": 6.25,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 25.0,
+        "v2": 8.333333333333332,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 6.25,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1",
+              "editor_2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      }
+    }
+  },
+  "1_0": {
+    "input_hash": "34a894ca411bd1981bdb197b1be5d086411e40216cbedf8537dca666271637b4",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 25.0,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      }
+    }
+  },
+  "1_1": {
+    "input_hash": "a1be40d541b50936ecefb76082cdcf6c0b385d07e4bccd17499143533681859c",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 25.0,
+        "correction": 12.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      }
+    }
+  },
+  "1_3": {
+    "input_hash": "69a0c4c9bf4ece73d2571cf547fc98daecd9d5b46db9b8198ef4fa7cd41b8d64",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 25.0,
+        "correction": 6.25,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 25.0,
+        "v2": 8.333333333333332,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 6.25,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1",
+              "editor_2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      }
+    }
+  },
+  "3_0": {
+    "input_hash": "773534ff57e331304a9dde3b80e80b43c6538a1e5acbc9afdc3fea2e09076953",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 12.5,
+        "correction": 37.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "H"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 50.0,
+        "v2": 16.666666666666664,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      }
+    }
+  },
+  "3_1": {
+    "input_hash": "fff3d176735b1203c2725a1c0e2674e18fa679fec2a3d6d668693628abf9d44e",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 12.5,
+        "correction": 12.5,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "I",
+              "J"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "K",
+              "L"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 50.0,
+        "v2": 16.666666666666664,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      }
+    }
+  },
+  "3_3": {
+    "input_hash": "61a1a726a383dcc2a6984c6d5cabacba300e0a8e382b07346746e51039f77c67",
+    "scores": {
+      "v1": {
+        "candidate": 50.0,
+        "correction": 25.0,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      },
+      "v2": {
+        "candidate": 12.5,
+        "correction": 6.25,
+        "notice0": 37.5,
+        "notice1": 25.0,
+        "notice2": 25.0
+      }
+    },
+    "posts": {
+      "editor_0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_0_2",
+              "editor_0_3",
+              "editor_0_4",
+              "editor_0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "editor_1": {
+        "v1": 25.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_1_2",
+              "editor_1_3",
+              "editor_1_4",
+              "editor_1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "editor_2": {
+        "v1": 25.0,
+        "v2": 8.333333333333332,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "editor_2_2",
+              "editor_2_3",
+              "editor_2_4",
+              "editor_2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "prior0": {
+        "v1": 75.0,
+        "v2": 75.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior0_0_0",
+              "prior0_0_1",
+              "prior0_0_2",
+              "prior0_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior0_1_0",
+              "prior0_1_1",
+              "prior0_1_2",
+              "prior0_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "prior1": {
+        "v1": 50.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior1_0_0",
+              "prior1_0_1",
+              "prior1_0_2",
+              "prior1_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior1_1_0",
+              "prior1_1_1",
+              "prior1_1_2",
+              "prior1_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0"
+            ],
+            "base": 0.5,
+            "adjusted": 0.25
+          }
+        ]
+      },
+      "prior2": {
+        "v1": 50.0,
+        "v2": 16.666666666666664,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "prior2_0_0",
+              "prior2_0_1",
+              "prior2_0_2",
+              "prior2_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "prior2_1_0",
+              "prior2_1_1",
+              "prior2_1_2",
+              "prior2_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1"
+            ],
+            "base": 0.5,
+            "adjusted": 0.16666666666666666
+          }
+        ]
+      },
+      "claim": {
+        "v1": 0.0,
+        "v2": 0.0,
+        "pairs": []
+      },
+      "notice0": {
+        "v1": 37.5,
+        "v2": 37.5,
+        "pairs": [
+          {
+            "pair": [
+              "M",
+              "N"
+            ],
+            "replies": [
+              "notice0_2",
+              "notice0_3",
+              "notice0_4",
+              "notice0_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.75,
+            "adjusted": 0.75
+          }
+        ]
+      },
+      "candidate": {
+        "v1": 50.0,
+        "v2": 12.5,
+        "pairs": [
+          {
+            "pair": [
+              "A",
+              "B"
+            ],
+            "replies": [
+              "candidate_0_0",
+              "candidate_0_1",
+              "candidate_0_2",
+              "candidate_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          },
+          {
+            "pair": [
+              "C",
+              "D"
+            ],
+            "replies": [
+              "candidate_1_0",
+              "candidate_1_1",
+              "candidate_1_2",
+              "candidate_1_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "prior0",
+              "prior1",
+              "prior2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      },
+      "notice1": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "O",
+              "P"
+            ],
+            "replies": [
+              "notice1_2",
+              "notice1_3",
+              "notice1_4",
+              "notice1_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.5
+            ],
+            "quality": 0.5,
+            "cross": true,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "notice2": {
+        "v1": 25.0,
+        "v2": 25.0,
+        "pairs": [
+          {
+            "pair": [
+              "G",
+              "I"
+            ],
+            "replies": [
+              "notice2_2",
+              "notice2_3",
+              "notice2_4",
+              "notice2_5"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": false,
+            "prior_roots": [],
+            "base": 0.5,
+            "adjusted": 0.5
+          }
+        ]
+      },
+      "correction": {
+        "v1": 25.0,
+        "v2": 6.25,
+        "pairs": [
+          {
+            "pair": [
+              "E",
+              "F"
+            ],
+            "replies": [
+              "correction_0_0",
+              "correction_0_1",
+              "correction_0_2",
+              "correction_0_3"
+            ],
+            "directional_means": [
+              1.0,
+              0.75
+            ],
+            "quality": 0.75,
+            "cross": true,
+            "prior_roots": [
+              "editor_0",
+              "editor_1",
+              "editor_2"
+            ],
+            "base": 0.5,
+            "adjusted": 0.125
+          }
+        ]
+      }
+    }
+  }
+}

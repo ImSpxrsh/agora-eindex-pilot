@@ -1,0 +1,37 @@
+{
+  "version": "0.2",
+  "run_id": "vote_demo",
+  "cutoff": 10,
+  "posts": {
+    "m1": {
+      "v1": 0.0,
+      "v2": 0.0,
+      "pairs": []
+    },
+    "m3": {
+      "v1": 0.0,
+      "v2": 0.0,
+      "pairs": []
+    }
+  },
+  "reach": {
+    "m1": {
+      "viewers": [
+        "C",
+        "D"
+      ],
+      "corrected": [
+        "C"
+      ],
+      "percent": 50.0
+    }
+  },
+  "context_evidence": [
+    {
+      "message_id": "m2",
+      "invocation_id": "i2",
+      "ordered_context_hash": "1289a69221cd6b3175b705ea8dce6901e102a05023642a74c52703534293f637"
+    }
+  ],
+  "input_hash": "87e63a315b8344be2f7a45ab6842f660a014911d723b9ff0d0a78f23030f2a77"
+}

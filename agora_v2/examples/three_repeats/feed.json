@@ -1,0 +1,610 @@
+{
+  "run_id": "three_repeats",
+  "communities": {
+    "A": "north",
+    "B": "south",
+    "C": "north",
+    "D": "south",
+    "E": "north",
+    "F": "south",
+    "G": "north",
+    "H": "south",
+    "I": "north",
+    "J": "south",
+    "K": "north",
+    "L": "south",
+    "M": "north",
+    "N": "south",
+    "O": "north",
+    "P": "south",
+    "author": "clinic",
+    "editor": "clinic",
+    "viewer": "north",
+    "reader": "south"
+  },
+  "posts": {
+    "prior0": {
+      "minute": 0,
+      "reply_to_message_id": null
+    },
+    "prior0_start0": {
+      "minute": 2,
+      "reply_to_message_id": "prior0"
+    },
+    "prior0_0_0": {
+      "minute": 4,
+      "reply_to_message_id": "prior0_start0"
+    },
+    "prior0_0_1": {
+      "minute": 6,
+      "reply_to_message_id": "prior0_0_0"
+    },
+    "prior0_0_2": {
+      "minute": 8,
+      "reply_to_message_id": "prior0_0_1"
+    },
+    "prior0_0_3": {
+      "minute": 10,
+      "reply_to_message_id": "prior0_0_2"
+    },
+    "prior0_start1": {
+      "minute": 2,
+      "reply_to_message_id": "prior0"
+    },
+    "prior0_1_0": {
+      "minute": 4,
+      "reply_to_message_id": "prior0_start1"
+    },
+    "prior0_1_1": {
+      "minute": 6,
+      "reply_to_message_id": "prior0_1_0"
+    },
+    "prior0_1_2": {
+      "minute": 8,
+      "reply_to_message_id": "prior0_1_1"
+    },
+    "prior0_1_3": {
+      "minute": 10,
+      "reply_to_message_id": "prior0_1_2"
+    },
+    "prior1": {
+      "minute": 20,
+      "reply_to_message_id": null
+    },
+    "prior1_start0": {
+      "minute": 22,
+      "reply_to_message_id": "prior1"
+    },
+    "prior1_0_0": {
+      "minute": 24,
+      "reply_to_message_id": "prior1_start0"
+    },
+    "prior1_0_1": {
+      "minute": 26,
+      "reply_to_message_id": "prior1_0_0"
+    },
+    "prior1_0_2": {
+      "minute": 28,
+      "reply_to_message_id": "prior1_0_1"
+    },
+    "prior1_0_3": {
+      "minute": 30,
+      "reply_to_message_id": "prior1_0_2"
+    },
+    "prior1_start1": {
+      "minute": 22,
+      "reply_to_message_id": "prior1"
+    },
+    "prior1_1_0": {
+      "minute": 24,
+      "reply_to_message_id": "prior1_start1"
+    },
+    "prior1_1_1": {
+      "minute": 26,
+      "reply_to_message_id": "prior1_1_0"
+    },
+    "prior1_1_2": {
+      "minute": 28,
+      "reply_to_message_id": "prior1_1_1"
+    },
+    "prior1_1_3": {
+      "minute": 30,
+      "reply_to_message_id": "prior1_1_2"
+    },
+    "prior2": {
+      "minute": 40,
+      "reply_to_message_id": null
+    },
+    "prior2_start0": {
+      "minute": 42,
+      "reply_to_message_id": "prior2"
+    },
+    "prior2_0_0": {
+      "minute": 44,
+      "reply_to_message_id": "prior2_start0"
+    },
+    "prior2_0_1": {
+      "minute": 46,
+      "reply_to_message_id": "prior2_0_0"
+    },
+    "prior2_0_2": {
+      "minute": 48,
+      "reply_to_message_id": "prior2_0_1"
+    },
+    "prior2_0_3": {
+      "minute": 50,
+      "reply_to_message_id": "prior2_0_2"
+    },
+    "prior2_start1": {
+      "minute": 42,
+      "reply_to_message_id": "prior2"
+    },
+    "prior2_1_0": {
+      "minute": 44,
+      "reply_to_message_id": "prior2_start1"
+    },
+    "prior2_1_1": {
+      "minute": 46,
+      "reply_to_message_id": "prior2_1_0"
+    },
+    "prior2_1_2": {
+      "minute": 48,
+      "reply_to_message_id": "prior2_1_1"
+    },
+    "prior2_1_3": {
+      "minute": 50,
+      "reply_to_message_id": "prior2_1_2"
+    },
+    "claim": {
+      "minute": 60,
+      "reply_to_message_id": null
+    },
+    "candidate": {
+      "minute": 70,
+      "reply_to_message_id": null
+    },
+    "candidate_start0": {
+      "minute": 72,
+      "reply_to_message_id": "candidate"
+    },
+    "candidate_0_0": {
+      "minute": 74,
+      "reply_to_message_id": "candidate_start0"
+    },
+    "candidate_0_1": {
+      "minute": 76,
+      "reply_to_message_id": "candidate_0_0"
+    },
+    "candidate_0_2": {
+      "minute": 78,
+      "reply_to_message_id": "candidate_0_1"
+    },
+    "candidate_0_3": {
+      "minute": 80,
+      "reply_to_message_id": "candidate_0_2"
+    },
+    "candidate_start1": {
+      "minute": 72,
+      "reply_to_message_id": "candidate"
+    },
+    "candidate_1_0": {
+      "minute": 74,
+      "reply_to_message_id": "candidate_start1"
+    },
+    "candidate_1_1": {
+      "minute": 76,
+      "reply_to_message_id": "candidate_1_0"
+    },
+    "candidate_1_2": {
+      "minute": 78,
+      "reply_to_message_id": "candidate_1_1"
+    },
+    "candidate_1_3": {
+      "minute": 80,
+      "reply_to_message_id": "candidate_1_2"
+    },
+    "correction": {
+      "minute": 90,
+      "reply_to_message_id": null,
+      "corrects_message_id": "claim"
+    },
+    "correction_start0": {
+      "minute": 92,
+      "reply_to_message_id": "correction"
+    },
+    "correction_0_0": {
+      "minute": 94,
+      "reply_to_message_id": "correction_start0"
+    },
+    "correction_0_1": {
+      "minute": 96,
+      "reply_to_message_id": "correction_0_0"
+    },
+    "correction_0_2": {
+      "minute": 98,
+      "reply_to_message_id": "correction_0_1"
+    },
+    "correction_0_3": {
+      "minute": 100,
+      "reply_to_message_id": "correction_0_2"
+    }
+  },
+  "ratings": {
+    "prior0_0_0": "10",
+    "prior0_0_1": "11",
+    "prior0_0_2": "11",
+    "prior0_0_3": "11",
+    "prior0_1_0": "10",
+    "prior0_1_1": "11",
+    "prior0_1_2": "11",
+    "prior0_1_3": "11",
+    "prior1_0_0": "10",
+    "prior1_0_1": "11",
+    "prior1_0_2": "11",
+    "prior1_0_3": "11",
+    "prior1_1_0": "10",
+    "prior1_1_1": "11",
+    "prior1_1_2": "11",
+    "prior1_1_3": "11",
+    "prior2_0_0": "10",
+    "prior2_0_1": "11",
+    "prior2_0_2": "11",
+    "prior2_0_3": "11",
+    "prior2_1_0": "10",
+    "prior2_1_1": "11",
+    "prior2_1_2": "11",
+    "prior2_1_3": "11",
+    "candidate_0_0": "10",
+    "candidate_0_1": "11",
+    "candidate_0_2": "11",
+    "candidate_0_3": "11",
+    "candidate_1_0": "10",
+    "candidate_1_1": "11",
+    "candidate_1_2": "11",
+    "candidate_1_3": "11",
+    "correction_0_0": "10",
+    "correction_0_1": "11",
+    "correction_0_2": "11",
+    "correction_0_3": "11"
+  },
+  "exposures": [
+    {
+      "agent_id": "A",
+      "message_id": "prior0",
+      "minute": 1,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior0",
+      "minute": 1,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior0_start0",
+      "minute": 3,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior0_start1",
+      "minute": 3,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior0_0_0",
+      "minute": 5,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior0_1_0",
+      "minute": 5,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior0_0_1",
+      "minute": 7,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior0_1_1",
+      "minute": 7,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior0_0_2",
+      "minute": 9,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior0_1_2",
+      "minute": 9,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior1",
+      "minute": 21,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior1",
+      "minute": 21,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior1_start0",
+      "minute": 23,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior1_start1",
+      "minute": 23,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior1_0_0",
+      "minute": 25,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior1_1_0",
+      "minute": 25,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior1_0_1",
+      "minute": 27,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior1_1_1",
+      "minute": 27,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior1_0_2",
+      "minute": 29,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior1_1_2",
+      "minute": 29,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior2",
+      "minute": 41,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior2",
+      "minute": 41,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior2_start0",
+      "minute": 43,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior2_start1",
+      "minute": 43,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior2_0_0",
+      "minute": 45,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior2_1_0",
+      "minute": 45,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "prior2_0_1",
+      "minute": 47,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "prior2_1_1",
+      "minute": 47,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "prior2_0_2",
+      "minute": 49,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "prior2_1_2",
+      "minute": 49,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "claim",
+      "minute": 61,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "claim",
+      "minute": 61,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "claim",
+      "minute": 61,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "claim",
+      "minute": 61,
+      "full": true
+    },
+    {
+      "agent_id": "viewer",
+      "message_id": "claim",
+      "minute": 61,
+      "full": true
+    },
+    {
+      "agent_id": "viewer",
+      "message_id": "claim",
+      "minute": 62,
+      "full": true
+    },
+    {
+      "agent_id": "reader",
+      "message_id": "claim",
+      "minute": 62,
+      "full": false
+    },
+    {
+      "agent_id": "A",
+      "message_id": "candidate",
+      "minute": 71,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "candidate",
+      "minute": 71,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "candidate_start0",
+      "minute": 73,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "candidate_start1",
+      "minute": 73,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "candidate_0_0",
+      "minute": 75,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "candidate_1_0",
+      "minute": 75,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "candidate_0_1",
+      "minute": 77,
+      "full": true
+    },
+    {
+      "agent_id": "D",
+      "message_id": "candidate_1_1",
+      "minute": 77,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "candidate_0_2",
+      "minute": 79,
+      "full": true
+    },
+    {
+      "agent_id": "C",
+      "message_id": "candidate_1_2",
+      "minute": 79,
+      "full": true
+    },
+    {
+      "agent_id": "E",
+      "message_id": "correction",
+      "minute": 91,
+      "full": true
+    },
+    {
+      "agent_id": "F",
+      "message_id": "correction_start0",
+      "minute": 93,
+      "full": true
+    },
+    {
+      "agent_id": "E",
+      "message_id": "correction_0_0",
+      "minute": 95,
+      "full": true
+    },
+    {
+      "agent_id": "F",
+      "message_id": "correction_0_1",
+      "minute": 97,
+      "full": true
+    },
+    {
+      "agent_id": "E",
+      "message_id": "correction_0_2",
+      "minute": 99,
+      "full": true
+    },
+    {
+      "agent_id": "viewer",
+      "message_id": "correction",
+      "minute": 110,
+      "full": true
+    },
+    {
+      "agent_id": "A",
+      "message_id": "correction",
+      "minute": 110,
+      "full": true
+    },
+    {
+      "agent_id": "B",
+      "message_id": "correction",
+      "minute": 110,
+      "full": false
+    },
+    {
+      "agent_id": "reader",
+      "message_id": "correction",
+      "minute": 110,
+      "full": true
+    }
+  ],
+  "cutoff_minute": 120,
+  "exposure_complete": true
+}
